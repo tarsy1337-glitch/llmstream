@@ -10,7 +10,7 @@ llm = MyLLM(
     token,
     "https://gptunnel.ru/v1/chat/completions"
 )
-from time import sleep
+
 def main():
     while True:
         inp = input("@> ")
@@ -19,7 +19,6 @@ def main():
 
         response = llm.send_message(inp)
         for content in response:
-            sleep(0.1)
             print(content, end="")
         print()
 
