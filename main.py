@@ -1,6 +1,6 @@
 import os
 from dotenv import load_dotenv
-
+from time import sleep
 from llm import MyLLM
 
 load_dotenv()
@@ -19,7 +19,10 @@ def main():
 
         response = llm.send_message(inp)
         for content in response:
-            print(content)
+            print(content, end="", flush=True)
+        print()
+
+    print(llm._messages)
 
 if __name__ == "__main__":
     main()
