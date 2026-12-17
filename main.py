@@ -8,7 +8,8 @@ token = os.environ.get("AI_KEY")
 
 llm = MyLLM(
     token,
-    "https://gptunnel.ru/v1/chat/completions"
+    "https://gptunnel.ru/v1/chat/completions",
+    "docs/"
 )
 
 def main():
